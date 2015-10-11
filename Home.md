@@ -13,4 +13,4 @@ bro is a highly flexible language that can be configured to provide you with gre
  - [misp2bro](https://github.com/thnyheim/misp2bro)
  - [Justin Azoff Labroatory](https://github.com/JustinAzoff/bro_scripts)
  - [CrowdStrike](https://github.com/CrowdStrike/cs-bro)
- - [GitHub trending Bro repos])https://github.com/trending?l=bro)
+ - [GitHub trending Bro repos](https://github.com/trending?l=bro)
